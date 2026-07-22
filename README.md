@@ -25,7 +25,10 @@ currency-converter/
 ├── style.css       
 ├── app.js         
 ├── codes.js       
-└── README.md       
+└── README.md   
+
+## Screenshoot
+<img width="502" height="523" alt="image" src="https://github.com/user-attachments/assets/6fdf5bc7-0771-41d2-a168-b0cb0a220d26" />
 
 
 ## How to Run
